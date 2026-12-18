@@ -18,7 +18,7 @@ namespace Dometrain.Linq.Cmd._7_CombiningResults
             // GroupJoin_Q();
             // GroupJoin_F();
             // LeftOuterJoin_Q();
-             LeftOuterJoin_F();
+            // LeftOuterJoin_F();
         }
 
         /// <summary>

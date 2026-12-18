@@ -3,6 +3,8 @@ using Dometrain.Linq.Cmd._4_OutputFromQueries;
 using Dometrain.Linq.Cmd._5_PartialResults;
 using Dometrain.Linq.Cmd._6_CheckingContents;
 using Dometrain.Linq.Cmd._7_CombiningResults;
+using Dometrain.Linq.Cmd._8_HowLinqWorks;
+using Dometrain.Linq.Cmd._9_ParallelExecution;
 
 new WhereConditions().Run();
 new Ordering().Run();
@@ -22,3 +24,6 @@ new AppendSequences().Run();
 new SetOperations().Run();
 new JoinCollectionsFromResults().Run();
 new JoiningData().Run();
+new EnumerableExample().Run();
+new QueryableExample().Run();
+new PlinqExamples().Run();
