@@ -1,6 +1,8 @@
 ﻿using Dometrain.Linq.Cmd._3_FilteringAndOrdering;
 using Dometrain.Linq.Cmd._4_OutputFromQueries;
 using Dometrain.Linq.Cmd._5_PartialResults;
+using Dometrain.Linq.Cmd._6_CheckingContents;
+using Dometrain.Linq.Cmd._7_CombiningResults;
 
 new WhereConditions().Run();
 new Ordering().Run();
@@ -11,3 +13,12 @@ new ProjectingResults().Run();
 new ChunkedResult().Run();
 new GroupedResults().Run();
 new SkipAndTake().Run();
+new RemoveDuplicates().Run();
+new CheckingForSingleItem().Run();
+new FindMatches().Run();
+new AggregateFunctions().Run();
+new CompareSequences().Run();
+new AppendSequences().Run();
+new SetOperations().Run();
+new JoinCollectionsFromResults().Run();
+new JoiningData().Run();
